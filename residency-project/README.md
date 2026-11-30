@@ -19,6 +19,23 @@ gem5 v26.0.0.0 (X86, syscall-emulation mode).
 - Power: per-state `MathExprPowerModel` for core and caches with **placeholder
   coefficients** (estimates only); DRAM energy from gem5's built-in DRAMPower model
 
+## How Phase 3 builds on Phase 2
+
+Phase 3 reuses the Phase 2 model rather than replacing it:
+
+- `phase3/kws_lowpower.py` is `phase2/kws_lowpower.py` plus one option,
+  `--dram-powerdown` (sets `enable_dram_powerdown` on the LPDDR3 interface).
+- `kws_weights.h`, `gen_weights.py` and `m5op_x86.S` are identical; the only
+  workload change is that `kws_infer.c` also sleeps after its last frame, so
+  every frame is one full 20 ms period.
+- The Phase 3 baseline reproduces the Phase 2 result (16.25 ms core-active
+  time, IPC 0.333, checksum `0x95e5f18c`).
+- Phase 2 left two open issues: DRAM energy was not counted, and the L2
+  supplied 83% of idle leakage. Phase 3 adds gem5 DRAM energy, tests DRAM
+  power-down (`O1`), and tests a 64 KB L2 (`O2`).
+- Phase 3 adds a compute-bound (`matmul.c`) and a memory-bound (`stream.c`)
+  workload for comparison.
+
 ## Reproduce (PD3)
 
 ```bash
