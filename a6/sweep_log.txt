@@ -1,0 +1,30 @@
+=== [1/4] cross-compiler: x86_64-linux-gnu-gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+=== [2/4] build daxpy_mt (static, -O3)
+--- FloatSimd-op check:
+objdump: can't disassemble for architecture UNKNOWN!
+
+=== [3/4] Hello World sanity run
+Beginning simulation!
+Hello world!
+Exiting @ tick 488970000 because exiting with last active thread context
+=== [4/4] sweep
+--- done opLat=6 issueLat=1 threads=1: daxpy_mt: threads=1 n=200000 reps=2 checksum=99999700000.0 wall=0.013s Exiting @ tick 27383771000 because exiting with last active thread context 
+--- done opLat=1 issueLat=6 threads=1: daxpy_mt: threads=1 n=200000 reps=2 checksum=99999700000.0 wall=0.013s Exiting @ tick 27383771000 because exiting with last active thread context 
+--- done opLat=3 issueLat=4 threads=1: daxpy_mt: threads=1 n=200000 reps=2 checksum=99999700000.0 wall=0.013s Exiting @ tick 27383771000 because exiting with last active thread context 
+--- done opLat=6 issueLat=1 threads=2: daxpy_mt: threads=2 n=200000 reps=2 checksum=99999700000.0 wall=0.007s Exiting @ tick 20978108000 because exiting with last active thread context 
+--- done opLat=1 issueLat=6 threads=2: daxpy_mt: threads=2 n=200000 reps=2 checksum=99999700000.0 wall=0.007s Exiting @ tick 20978108000 because exiting with last active thread context 
+--- done opLat=3 issueLat=4 threads=2: daxpy_mt: threads=2 n=200000 reps=2 checksum=99999700000.0 wall=0.007s Exiting @ tick 20978108000 because exiting with last active thread context 
+--- done opLat=6 issueLat=1 threads=4: daxpy_mt: threads=4 n=200000 reps=2 checksum=99999700000.0 wall=0.003s Exiting @ tick 17698699000 because exiting with last active thread context 
+--- done opLat=1 issueLat=6 threads=4: daxpy_mt: threads=4 n=200000 reps=2 checksum=99999700000.0 wall=0.003s Exiting @ tick 17698699000 because exiting with last active thread context 
+--- done opLat=3 issueLat=4 threads=4: daxpy_mt: threads=4 n=200000 reps=2 checksum=99999700000.0 wall=0.003s Exiting @ tick 17698699000 because exiting with last active thread context 
+=== SWEEP DONE
+opLat,issueLat,threads,sim_seconds,sim_ticks,ipc_avg,cpi_avg,floatsimd_insts,total_insts
+1,6,1,0.000000,0,0.0000,0.0000,0,0
+1,6,2,0.000000,0,0.0000,0.0000,0,0
+1,6,4,0.000000,0,0.0000,0.0000,0,0
+3,4,1,0.000000,0,0.0000,0.0000,0,0
+3,4,2,0.000000,0,0.0000,0.0000,0,0
+3,4,4,0.000000,0,0.0000,0.0000,0,0
+6,1,1,0.000000,0,0.0000,0.0000,0,0
+6,1,2,0.000000,0,0.0000,0.0000,0,0
+6,1,4,0.000000,0,0.0000,0.0000,0,0
