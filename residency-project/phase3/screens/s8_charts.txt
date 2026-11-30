@@ -1,0 +1,7 @@
+root@9c69c3bde160:/gem5# cd residency_project/d3 && python3 make_charts.py && ls -la chart*.png
+time ratios [3.958, 3.926, 2.933]
+dyn energy ratios [0.5626, 0.5631, 0.564]
+wrote chart1_optimizations.png chart2_dvfs_policy.png chart3_theory.png
+-rw-r--r-- 1 root root 66514 Nov 30 03:56 chart1_optimizations.png
+-rw-r--r-- 1 root root 62007 Nov 30 03:56 chart2_dvfs_policy.png
+-rw-r--r-- 1 root root 57223 Nov 30 03:56 chart3_theory.png

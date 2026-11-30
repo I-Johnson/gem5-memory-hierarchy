@@ -1,0 +1,31 @@
+root@9c69c3bde160:/gem5# uname -m
+aarch64
+root@9c69c3bde160:/gem5# x86_64-linux-gnu-gcc --version | head -1
+x86_64-linux-gnu-gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+root@9c69c3bde160:/gem5# ls -la build/X86/gem5.opt
+-rwxr-xr-x 1 root root 1002295264 Nov 15 01:48 build/X86/gem5.opt
+root@9c69c3bde160:/gem5# ls residency_project/d3
+chart1_optimizations.png
+chart2_dvfs_policy.png
+chart3_theory.png
+gen_weights.py
+kws_infer.c
+kws_infer_native
+kws_infer_x86
+kws_lowpower.py
+kws_weights.h
+m5op_x86.S
+m5out
+make_charts.py
+matmul.c
+matmul_native
+matmul_x86
+native_ref.txt
+results.csv
+results_table.txt
+run_d3.sh
+screens
+stream.c
+stream_native
+stream_x86
+summarize.py

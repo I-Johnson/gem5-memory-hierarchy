@@ -1,0 +1,23 @@
+root@9c69c3bde160:/gem5# time bash residency_project/d3/run_d3.sh
+residency_project/d3/m5out/B_kws_200.log:KWS checksum: 0x95e5f18c over 4 frames
+residency_project/d3/m5out/B_kws_50.log:KWS checksum: 0x95e5f18c over 4 frames
+residency_project/d3/m5out/B_matmul_200.log:MATMUL checksum: 0x07f5d22c over 4 reps
+residency_project/d3/m5out/B_matmul_50.log:MATMUL checksum: 0x07f5d22c over 4 reps
+residency_project/d3/m5out/B_stream_200.log:STREAM checksum: 0x10a00000 over 4 passes
+residency_project/d3/m5out/B_stream_50.log:STREAM checksum: 0x10a00000 over 4 passes
+residency_project/d3/m5out/O1_kws_200.log:KWS checksum: 0x95e5f18c over 4 frames
+residency_project/d3/m5out/O1_kws_50.log:KWS checksum: 0x95e5f18c over 4 frames
+residency_project/d3/m5out/O1_matmul_200.log:MATMUL checksum: 0x07f5d22c over 4 reps
+residency_project/d3/m5out/O1_matmul_50.log:MATMUL checksum: 0x07f5d22c over 4 reps
+residency_project/d3/m5out/O1_stream_200.log:STREAM checksum: 0x10a00000 over 4 passes
+residency_project/d3/m5out/O1_stream_50.log:STREAM checksum: 0x10a00000 over 4 passes
+residency_project/d3/m5out/O2_kws_200.log:KWS checksum: 0x95e5f18c over 4 frames
+residency_project/d3/m5out/O2_kws_50.log:KWS checksum: 0x95e5f18c over 4 frames
+residency_project/d3/m5out/O2_matmul_200.log:MATMUL checksum: 0x07f5d22c over 4 reps
+residency_project/d3/m5out/O2_matmul_50.log:MATMUL checksum: 0x07f5d22c over 4 reps
+residency_project/d3/m5out/O2_stream_200.log:STREAM checksum: 0x10a00000 over 4 passes
+residency_project/d3/m5out/O2_stream_50.log:STREAM checksum: 0x10a00000 over 4 passes
+
+real	0m7.658s
+user	1m11.264s
+sys	0m0.914s

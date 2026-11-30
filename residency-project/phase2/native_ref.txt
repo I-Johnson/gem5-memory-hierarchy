@@ -1,0 +1,5 @@
+frame 0: class 0 (logit 50083)
+frame 1: class 7 (logit 69228)
+frame 2: class 4 (logit 60970)
+frame 3: class 11 (logit 63961)
+KWS checksum: 0x95e5f18c over 4 frames

@@ -1,0 +1,3 @@
+KWS checksum: 0x95e5f18c over 4 frames
+MATMUL checksum: 0x07f5d22c over 4 reps
+STREAM checksum: 0x10a00000 over 4 passes

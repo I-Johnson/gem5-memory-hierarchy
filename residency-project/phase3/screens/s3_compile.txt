@@ -1,0 +1,6 @@
+root@9c69c3bde160:/gem5# cd residency_project/d3 && x86_64-linux-gnu-gcc -O2 -static -DGEM5 -o kws_infer_x86 kws_infer.c m5op_x86.S && x86_64-linux-gnu-gcc -O2 -static -o matmul_x86 matmul.c && x86_64-linux-gnu-gcc -O2 -static -o stream_x86 stream.c && file kws_infer_x86 | cut -c1-90
+kws_infer_x86: ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked
+root@9c69c3bde160:/gem5# cd residency_project/d3 && gcc -O2 -o kws_infer_native kws_infer.c && ./kws_infer_native 4 | tail -1 && gcc -O2 -o matmul_native matmul.c && ./matmul_native 4 && gcc -O2 -o stream_native stream.c && ./stream_native 4
+KWS checksum: 0x95e5f18c over 4 frames
+MATMUL checksum: 0x07f5d22c over 4 reps
+STREAM checksum: 0x10a00000 over 4 passes

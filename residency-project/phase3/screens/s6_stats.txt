@@ -1,0 +1,17 @@
+root@9c69c3bde160:/gem5# grep -E '^(simSeconds|simInsts)|system.cpu.ipc |cpu.power_state.pwrStateResidencyTicks|l2cache.power_model.(dyn|stat)|rank0.(totalEnergy|averagePower)' residency_project/d3/m5out/B_kws_200/stats.txt | cut -c1-80
+simSeconds                                   0.080011                       # Nu
+simInsts                                      1082160                       # Nu
+system.cpu.ipc                               0.332949                       # IP
+system.cpu.power_state.pwrStateResidencyTicks::ON  16251035000                  
+system.cpu.power_state.pwrStateResidencyTicks::CLK_GATED      6000000           
+system.cpu.power_state.pwrStateResidencyTicks::OFF  63754000000                 
+system.l2cache.power_model.dynamicPower      0.000001                       # Dy
+system.l2cache.power_model.staticPower       0.000128                       # St
+system.mem_ctrl.dram.rank0.totalEnergy   3174098762.999605                      
+system.mem_ctrl.dram.rank0.averagePower     39.670762                       # Co
+root@9c69c3bde160:/gem5# grep -E 'rank0.(totalEnergy|averagePower|pwrStateTime::(IDLE|SREF|PRE_PDN))' residency_project/d3/m5out/O1_kws_200/stats.txt | cut -c1-80
+system.mem_ctrl.dram.rank0.totalEnergy   337435004.174998                       
+system.mem_ctrl.dram.rank0.averagePower      4.212660                       # Co
+system.mem_ctrl.dram.rank0.pwrStateTime::IDLE     46740000                      
+system.mem_ctrl.dram.rank0.pwrStateTime::SREF  75028981000                      
+system.mem_ctrl.dram.rank0.pwrStateTime::PRE_PDN   2272631000                   

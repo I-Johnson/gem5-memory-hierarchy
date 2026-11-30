@@ -27,6 +27,9 @@ Experiment code, configurations, and measured results. The written report
 - `screenshot-*.png` - terminal screenshots: gem5 run outputs and results,
   the gem5 configuration, the native experiment, and the Hello World
   smoke test
+- `residency-project/` - MSCS-531 residency project (low-power
+  keyword-spotting processor): Phase 2 implementation and Phase 3
+  performance/power simulation and optimization; see its README
 
 ## Reproduce
 

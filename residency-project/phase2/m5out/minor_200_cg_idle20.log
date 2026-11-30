@@ -1,0 +1,37 @@
+warn: Base 10 memory/cache size 512MB will be cast to base 2 size 512MiB.
+warn: Base 10 memory/cache size 16kB will be cast to base 2 size 16KiB.
+warn: Base 10 memory/cache size 16kB will be cast to base 2 size 16KiB.
+warn: Base 10 memory/cache size 256kB will be cast to base 2 size 256KiB.
+Global frequency set at 1000000000000 ticks per second
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/base/statistics.hh:279: warn: One of the stats is a legacy stat. Legacy stat is a stat that does not belong to any statistics::Group. Legacy stat is deprecated.
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedStore
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdUnitStrideSegmentedFaultOnlyFirstLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedLoad
+src/cpu/minor/execute.cc:164: warn: No functional unit for OpClass SimdStrideSegmentedStore
+src/base/remote_gdb.cc:418: warn: Sockets disabled, not accepting gdb connections
+src/sim/power_state.cc:105: warn: PowerState: Already in the requested power state, request ignored
+gem5 Simulator System.  https://www.gem5.org
+gem5 is copyrighted software; use the --copyright option for details.
+
+gem5 version 26.0.0.0
+gem5 compiled Nov 15 2026 01:46:36
+gem5 started Nov 15 2026 02:09:03
+gem5 executing on 9c69c3bde160, pid 6230
+command line: build/X86/gem5.opt -d residency_project/d2/m5out/minor_200_cg_idle20 residency_project/d2/kws_lowpower.py --binary residency_project/d2/kws_infer_gem5 --perf-level 0 --idle-us 20000 --no-power-gating
+
+info: Standard input is not a terminal, disabling listeners.
+KWS-LP: cpu=minor width=1 perf_level=0 (200MHz @ 1.0V) L1I=16kB L1D=16kB L2=256kB power_gating=off
+src/sim/syscall_emul.cc:86: warn: ignoring syscall set_robust_list(...)
+src/sim/syscall_emul.cc:86: warn: ignoring syscall rseq(...)
+src/sim/mem_state.cc:443: info: Increasing stack size by one page.
+src/sim/syscall_emul.hh:1123: warn: readlink() called on '/proc/self/exe' may yield unexpected results in various settings.
+      Returning '/gem5/residency_project/d2/kws_infer_gem5'
+src/sim/syscall_emul.cc:86: warn: ignoring syscall mprotect(...)
+frame 0: class 0 (logit 50083)
+frame 1: class 7 (logit 69228)
+frame 2: class 4 (logit 60970)
+frame 3: class 11 (logit 63961)
+KWS checksum: 0x95e5f18c over 4 frames
+Exiting @ tick 76252145000 because exiting with last active thread context
